@@ -9,11 +9,15 @@
 #         print('True')
 
 def strr(a,b):
+    count = 0
     for i in range(0,len(a)):
         if a[i] == b:
             print('True')
+            count = count +1
+    if count ==0:
+        print('false')    
 z = 'rithu'
-y = 't'
+y = 'o'
 strr(z,y)
 
 

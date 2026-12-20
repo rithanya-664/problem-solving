@@ -8,8 +8,7 @@
 def rev(s):
     b = ''
     for i in range(len(s)-1,-1,-1):
-        a = s[i]
-        b = b+a
+        b = b+s[i]
     print(b)
-z='hello'
+z='hello hi'
 rev(z)    
